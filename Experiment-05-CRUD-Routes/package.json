@@ -1,0 +1,11 @@
+{
+  "name": "exp05-routing",
+  "version": "1.0.0",
+  "description": "Experiment 5: Implementing GET, POST, PUT and DELETE Routes in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "http", "crud", "routing"],
+  "license": "ISC"
+}
