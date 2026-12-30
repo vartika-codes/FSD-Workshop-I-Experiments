@@ -1,0 +1,14 @@
+{
+  "name": "exp06-express-pages",
+  "version": "1.0.0",
+  "description": "Experiment 6: Express Server Serving Multiple HTML Pages",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "ISC"
+}
