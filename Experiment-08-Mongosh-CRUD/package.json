@@ -1,0 +1,15 @@
+{
+  "name": "exp08-mongosh-crud",
+  "version": "1.0.0",
+  "description": "Experiment 8: MongoDB CRUD Operations Using mongosh",
+  "type": "module",
+  "main": "crud-node.js",
+  "scripts": {
+    "start": "node crud-node.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.12.0"
+  },
+  "license": "ISC"
+}
