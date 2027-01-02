@@ -1,0 +1,15 @@
+{
+  "name": "exp07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "Experiment 7: MongoDB Database and Collection Setup",
+  "type": "module",
+  "main": "verify-connection.js",
+  "scripts": {
+    "start": "node verify-connection.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.12.0"
+  },
+  "license": "ISC"
+}
